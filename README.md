@@ -39,11 +39,3 @@ El vídeo y el fondo se dibujan en un `<canvas>`; el resultado se captura con `c
 ## Compatibilidad
 
 Funciona en navegadores modernos (Chrome, Edge, Safari, Firefox). Los formatos de exportación (MP4/WebM) y algunas funciones, como el gotero de color, dependen de cada navegador. Si el navegador no puede generar MP4, la exportación se hace en WebM.
-
-## Publicar con GitHub Pages
-
-*Settings → Pages → Deploy from a branch →* rama `main`, carpeta `/ (root)`.
-
-## Licencia
-
-MIT. Añade un archivo `LICENSE` si quieres que otras personas puedan reutilizarlo.
